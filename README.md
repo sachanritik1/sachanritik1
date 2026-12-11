@@ -12,13 +12,13 @@ Backend engineer with about 2 years of experience in Node.js, TypeScript and Pyt
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [returns-agent](https://github.com/sachanritik1/returns-agent) | LLM support agent for returns and exchanges. The model only proposes a return, and code enforces the return window, customer isolation and confirmation. Includes an eval suite covering prompt injection, cross-customer access, expired windows and human handoff. | Python, FastAPI, pydantic, OpenRouter, pytest |
-| [sourcebook](https://github.com/sachanritik1/sourcebook) | Multi-tenant document research workspace with private uploads, background processing, citations validated against retrieved chunks, idempotent uploads and per-workspace rate limits. | TypeScript, Express, Next.js, PostgreSQL/pgvector, BullMQ, Docker |
+| [semantic-search](https://github.com/sachanritik1/semantic-search) | Document Q&A over PDFs with hybrid retrieval (vector and BM25), multi-query expansion, reranking, source-grounded answers streamed over SSE, and Langfuse tracing. | Python, FastAPI, Weaviate, PostgreSQL, TanStack Start |
 
 ## Tech
 
 - **Languages:** TypeScript, JavaScript, Python
 - **Backend:** Node.js, NestJS, Express, FastAPI
-- **Data:** PostgreSQL, pgvector
+- **Data:** PostgreSQL, Weaviate
 - **Infra:** Docker, AWS (Lambda, EC2), CI/CD
 - **AI:** tool calling, RAG, evals, OpenRouter, Langfuse. Currently learning LangChain and LangGraph.
 
